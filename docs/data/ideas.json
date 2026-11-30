@@ -1,6 +1,372 @@
 {
  "weeks": [
   {
+   "week_id": "2026-W49",
+   "label": "23 Nov – 30 Nov 2026",
+   "period": {
+    "from": "2026-11-23T19:41:18+00:00",
+    "to": "2026-11-30T19:41:18+00:00"
+   },
+   "generated_at": "2026-11-30T19:41:26+00:00",
+   "summary": {
+    "stories": 633,
+    "by_area": {
+     "cyber": 282,
+     "ai": 111,
+     "tech": 240,
+     "drp": 23
+    },
+    "critical_high": 48,
+    "rising": [
+     {
+      "theme": "Backup & data protection",
+      "this_week": 8,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "Data breach / leak",
+      "this_week": 63,
+      "trend": "Rising"
+     },
+     {
+      "theme": "Cyberattacks & incidents",
+      "this_week": 51,
+      "trend": "Rising"
+     }
+    ],
+    "history_ok": true,
+    "top_stories": [
+     {
+      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Critical Drupal installer flaw under active attack (CVE-2026-132165)",
+      "url": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/",
+      "source": "Help Net Security",
+      "severity": "critical"
+     },
+     {
+      "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+      "source": "BleepingComputer",
+      "severity": "critical"
+     },
+     {
+      "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     }
+    ]
+   },
+   "ideas": [
+    {
+     "number": 1,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "From cyberattack to back in business: lessons from this week's incidents",
+     "theme": "Cyberattacks & incidents",
+     "trend": {
+      "this_week": 51,
+      "share_pct": 8.1,
+      "share_before_pct": 4.9,
+      "change_pct": 65,
+      "label": "Rising"
+     },
+     "why_now": "51 stories this week on cyberattacks & incidents: 8.1% of all news, compared with 4.9% over the 3 weeks before (rising). Biggest story: \"Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators\" (The Hacker News).",
+     "angle": "Look beyond the breach headline to the business impact: what stopped working, how long it took to restore operations, and how the company communicated.",
+     "outline": [
+      "The incidents and their business impact",
+      "What a good first 72 hours looks like",
+      "Communication: customers, staff, regulators",
+      "Building a cyber-incident playbook into your DR plan"
+     ],
+     "audience": "IT and business continuity teams",
+     "sources": [
+      {
+       "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+       "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+       "source": "The Hacker News",
+       "published": "2026-11-27T06:04:20Z"
+      },
+      {
+       "title": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says",
+       "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
+       "source": "SecurityWeek",
+       "published": "2026-11-24T22:41:58Z"
+      },
+      {
+       "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
+       "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
+       "source": "SecurityWeek",
+       "published": "2026-11-24T14:49:59Z"
+      },
+      {
+       "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+       "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+       "source": "The Record",
+       "published": "2026-11-30T15:55:00Z"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "Cloud concentration risk: what happens when your provider has a bad week",
+     "theme": "Cloud & infrastructure",
+     "trend": {
+      "this_week": 28,
+      "share_pct": 4.4,
+      "share_before_pct": 5.3,
+      "change_pct": -17,
+      "label": "Steady"
+     },
+     "why_now": "28 stories this week on cloud & infrastructure: 4.4% of all news, compared with 5.3% over the 3 weeks before (steady). Biggest story: \"easyDNS data breach exposes customer personal info, AWS keys\" (BleepingComputer).",
+     "angle": "Use this week's cloud news to discuss shared-responsibility gaps, multi-region design and what 'exit strategy' really means.",
+     "outline": [
+      "What happened this week",
+      "Shared responsibility: what the provider will not recover for you",
+      "Multi-region vs. multi-cloud: costs and benefits",
+      "A practical cloud resilience checklist"
+     ],
+     "audience": "Cloud architects, IT managers",
+     "sources": [
+      {
+       "title": "easyDNS data breach exposes customer personal info, AWS keys",
+       "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+       "source": "BleepingComputer",
+       "published": "2026-11-30T08:53:56Z"
+      },
+      {
+       "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+       "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+       "source": "BleepingComputer",
+       "published": "2026-11-27T15:09:40Z"
+      },
+      {
+       "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+       "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+       "source": "Help Net Security",
+       "published": "2026-11-29T09:00:10Z"
+      },
+      {
+       "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
+       "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+       "source": "The Hacker News",
+       "published": "2026-11-25T06:37:06Z"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "63 breach stories in 7 days: the patterns behind the headlines",
+     "theme": "Data breach / leak",
+     "trend": {
+      "this_week": 63,
+      "share_pct": 10.0,
+      "share_before_pct": 6.1,
+      "change_pct": 64,
+      "label": "Rising"
+     },
+     "why_now": "63 stories this week on data breach / leak: 10% of all news, compared with 6.1% over the 3 weeks before (rising). Biggest story: \"Hackers exploit critical WordPress WP Rocket flaw to breach sites\" (BleepingComputer).",
+     "angle": "Find the common root causes (stolen credentials, third parties, misconfiguration) and judge how well each company detected, contained and disclosed the breach.",
+     "outline": [
+      "The breaches of the week",
+      "Three root causes that keep repeating",
+      "Detection and disclosure: who did it well",
+      "Five controls that would have helped"
+     ],
+     "audience": "Security teams and business leaders",
+     "sources": [
+      {
+       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+       "source": "BleepingComputer",
+       "published": "2026-11-30T16:20:14Z"
+      },
+      {
+       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+       "source": "BleepingComputer",
+       "published": "2026-11-29T15:16:42Z"
+      },
+      {
+       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+       "source": "The Hacker News",
+       "published": "2026-11-30T15:16:38Z"
+      },
+      {
+       "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+       "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+       "source": "The Hacker News",
+       "published": "2026-11-27T06:04:20Z"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "Identity is the new perimeter: 38 stories on credentials and account takeover",
+     "theme": "Identity & access",
+     "trend": {
+      "this_week": 38,
+      "share_pct": 6.0,
+      "share_before_pct": 4.0,
+      "change_pct": 49,
+      "label": "Rising"
+     },
+     "why_now": "38 stories this week on identity & access: 6% of all news, compared with 4% over the 3 weeks before (rising). Biggest story: \"⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption…\" (The Hacker News).",
+     "angle": "Connect the week's credential and MFA stories to a simple identity-security roadmap.",
+     "outline": [
+      "What happened this week",
+      "How attackers bypass MFA",
+      "Phishing-resistant MFA and passkeys",
+      "Recovering identity systems after a compromise"
+     ],
+     "audience": "IT and security teams",
+     "sources": [
+      {
+       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+       "source": "The Hacker News",
+       "published": "2026-11-30T15:16:38Z"
+      },
+      {
+       "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+       "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+       "source": "The Hacker News",
+       "published": "2026-11-30T12:23:02Z"
+      },
+      {
+       "title": "College Board confirms data breach after unauthorized password changes",
+       "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+       "source": "BleepingComputer",
+       "published": "2026-11-28T17:45:59Z"
+      },
+      {
+       "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
+       "source": "BleepingComputer",
+       "published": "2026-11-23T19:42:20Z"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "AI's chip and power crunch: a resilience risk nobody planned for",
+     "theme": "Chips & compute",
+     "trend": {
+      "this_week": 47,
+      "share_pct": 7.4,
+      "share_before_pct": 10.1,
+      "change_pct": -27,
+      "label": "Falling"
+     },
+     "why_now": "47 stories this week on chips & compute: 7.4% of all news, compared with 10.1% over the 3 weeks before (falling). Biggest story: \"Nvidia pressured to release Trump transcript before Congress grills Jensen Huang\" (Ars Technica).",
+     "angle": "Connect AI infrastructure news (chips, data centres, power, export rules) to availability and continuity risks for organisations that depend on AI services.",
+     "outline": [
+      "The infrastructure news of the week",
+      "Concentration and supply risks",
+      "What happens to your AI-dependent processes in an outage",
+      "Building fallback options"
+     ],
+     "audience": "IT leaders and architects",
+     "sources": [
+      {
+       "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+       "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+       "source": "Ars Technica",
+       "published": "2026-11-30T18:28:09Z"
+      },
+      {
+       "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+       "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+       "source": "TechCrunch",
+       "published": "2026-11-30T16:15:45Z"
+      },
+      {
+       "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+       "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+       "source": "TechCrunch",
+       "published": "2026-11-30T15:45:19Z"
+      },
+      {
+       "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+       "source": "The Verge – AI",
+       "published": "2026-11-30T15:06:45Z"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "This week's AI research, explained for practitioners",
+     "theme": "Models & research",
+     "trend": {
+      "this_week": 32,
+      "share_pct": 5.1,
+      "share_before_pct": 6.2,
+      "change_pct": -18,
+      "label": "Steady"
+     },
+     "why_now": "32 stories this week on models & research: 5.1% of all news, compared with 6.2% over the 3 weeks before (steady). Biggest story: \"Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains\" (The Hacker News).",
+     "angle": "Pick the 2–3 research results with real-world impact and explain them simply.",
+     "outline": [
+      "The research highlights",
+      "Why they matter",
+      "Limits and caveats",
+      "What to try or watch next"
+     ],
+     "audience": "AI-curious professionals",
+     "sources": [
+      {
+       "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+       "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+       "source": "The Hacker News",
+       "published": "2026-11-25T12:48:54Z"
+      },
+      {
+       "title": "Researchers Find a New AI Attack Path: Agent Instructions",
+       "url": "https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/",
+       "source": "Infosecurity Magazine",
+       "published": "2026-11-24T09:30:00Z"
+      },
+      {
+       "title": "We're rolling out a new model training control for Search Services History.",
+       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+       "source": "Google AI Blog",
+       "published": "2026-11-30T15:00:00Z"
+      },
+      {
+       "title": "US county court is now paper-only following cybersecurity incident",
+       "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+       "source": "The Verge",
+       "published": "2026-11-30T10:35:46Z"
+      }
+     ]
+    }
+   ],
+   "emailed_at": null
+  },
+  {
    "week_id": "2026-W48",
    "label": "16 Nov – 23 Nov 2026",
    "period": {

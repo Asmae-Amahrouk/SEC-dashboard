@@ -1,6 +1,372 @@
 {
  "weeks": [
   {
+   "week_id": "2026-W50",
+   "label": "30 Nov – 07 Dec 2026",
+   "period": {
+    "from": "2026-11-30T20:09:13+00:00",
+    "to": "2026-12-07T20:09:13+00:00"
+   },
+   "generated_at": "2026-12-07T20:09:30+00:00",
+   "summary": {
+    "stories": 766,
+    "by_area": {
+     "cyber": 325,
+     "ai": 177,
+     "tech": 264,
+     "drp": 30
+    },
+    "critical_high": 54,
+    "rising": [
+     {
+      "theme": "Tech policy & antitrust",
+      "this_week": 20,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "Critical infrastructure",
+      "this_week": 17,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "AI policy & regulation",
+      "this_week": 4,
+      "trend": "Rising fast"
+     }
+    ],
+    "history_ok": true,
+    "top_stories": [
+     {
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "source": "Dark Reading",
+      "severity": "critical"
+     },
+     {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical"
+     },
+     {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+      "source": "Help Net Security",
+      "severity": "critical"
+     },
+     {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     }
+    ]
+   },
+   "ideas": [
+    {
+     "number": 1,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "From cyberattack to back in business: lessons from this week's incidents",
+     "theme": "Cyberattacks & incidents",
+     "trend": {
+      "this_week": 38,
+      "share_pct": 5.0,
+      "share_before_pct": 6.2,
+      "change_pct": -20,
+      "label": "Falling"
+     },
+     "why_now": "38 stories this week on cyberattacks & incidents: 5% of all news, compared with 6.2% over the 3 weeks before (falling). Biggest story: \"Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks\" (The Hacker News).",
+     "angle": "Look beyond the breach headline to the business impact: what stopped working, how long it took to restore operations, and how the company communicated.",
+     "outline": [
+      "The incidents and their business impact",
+      "What a good first 72 hours looks like",
+      "Communication: customers, staff, regulators",
+      "Building a cyber-incident playbook into your DR plan"
+     ],
+     "audience": "IT and business continuity teams",
+     "sources": [
+      {
+       "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+       "source": "The Hacker News",
+       "published": "2026-12-05T11:04:59Z"
+      },
+      {
+       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+       "source": "BleepingComputer",
+       "published": "2026-12-04T01:08:48Z"
+      },
+      {
+       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+       "source": "BleepingComputer",
+       "published": "2026-12-03T09:08:34Z"
+      },
+      {
+       "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+       "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+       "source": "SecurityWeek",
+       "published": "2026-12-07T12:00:38Z"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "Cloud concentration risk: what happens when your provider has a bad week",
+     "theme": "Cloud & infrastructure",
+     "trend": {
+      "this_week": 32,
+      "share_pct": 4.2,
+      "share_before_pct": 5.0,
+      "change_pct": -17,
+      "label": "Steady"
+     },
+     "why_now": "32 stories this week on cloud & infrastructure: 4.2% of all news, compared with 5% over the 3 weeks before (steady). Biggest story: \"CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation\" (The Hacker News).",
+     "angle": "Use this week's cloud news to discuss shared-responsibility gaps, multi-region design and what 'exit strategy' really means.",
+     "outline": [
+      "What happened this week",
+      "Shared responsibility: what the provider will not recover for you",
+      "Multi-region vs. multi-cloud: costs and benefits",
+      "A practical cloud resilience checklist"
+     ],
+     "audience": "Cloud architects, IT managers",
+     "sources": [
+      {
+       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+       "source": "The Hacker News",
+       "published": "2026-12-05T05:51:09Z"
+      },
+      {
+       "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+       "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+       "source": "SecurityWeek",
+       "published": "2026-12-07T11:03:36Z"
+      },
+      {
+       "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+       "source": "BleepingComputer",
+       "published": "2026-12-07T09:34:17Z"
+      },
+      {
+       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+       "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+       "source": "BleepingComputer",
+       "published": "2026-12-02T21:06:22Z"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "88 vulnerability stories in one week: how to decide what to patch first",
+     "theme": "Vulnerability",
+     "trend": {
+      "this_week": 88,
+      "share_pct": 11.5,
+      "share_before_pct": 16.1,
+      "change_pct": -29,
+      "label": "Falling"
+     },
+     "why_now": "88 stories this week on vulnerability: 11.5% of all news, compared with 16.1% over the 3 weeks before (falling). Biggest story: \"Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw\" (Dark Reading).",
+     "angle": "Help readers decide what to patch first using exploitation status (CISA KEV), exposure and business impact rather than CVSS alone.",
+     "outline": [
+      "This week's most important vulnerabilities",
+      "Why CVSS alone misleads",
+      "A simple prioritisation matrix",
+      "Emergency change process without breaking production"
+     ],
+     "audience": "Security and IT teams",
+     "sources": [
+      {
+       "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+       "source": "Dark Reading",
+       "published": "2026-12-07T15:55:18Z"
+      },
+      {
+       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+       "source": "BleepingComputer",
+       "published": "2026-12-07T08:30:41Z"
+      },
+      {
+       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+       "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+       "source": "The Hacker News",
+       "published": "2026-12-03T09:33:45Z"
+      },
+      {
+       "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+       "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+       "source": "Help Net Security",
+       "published": "2026-12-07T14:40:49Z"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "53 breach stories in 7 days: the patterns behind the headlines",
+     "theme": "Data breach / leak",
+     "trend": {
+      "this_week": 53,
+      "share_pct": 6.9,
+      "share_before_pct": 7.9,
+      "change_pct": -13,
+      "label": "Steady"
+     },
+     "why_now": "53 stories this week on data breach / leak: 6.9% of all news, compared with 7.9% over the 3 weeks before (steady). Biggest story: \"Osaic Wealth data breach impacts personal info of 3.3 million people\" (BleepingComputer).",
+     "angle": "Find the common root causes (stolen credentials, third parties, misconfiguration) and judge how well each company detected, contained and disclosed the breach.",
+     "outline": [
+      "The breaches of the week",
+      "Three root causes that keep repeating",
+      "Detection and disclosure: who did it well",
+      "Five controls that would have helped"
+     ],
+     "audience": "Security teams and business leaders",
+     "sources": [
+      {
+       "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+       "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+       "source": "BleepingComputer",
+       "published": "2026-12-02T22:32:39Z"
+      },
+      {
+       "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+       "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+       "source": "TechCrunch",
+       "published": "2026-12-02T19:08:06Z"
+      },
+      {
+       "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+       "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+       "source": "SecurityWeek",
+       "published": "2026-12-02T13:11:38Z"
+      },
+      {
+       "title": "Liberty Mutual investigates data breach after hackers email customers",
+       "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+       "source": "BleepingComputer",
+       "published": "2026-12-06T21:01:30Z"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "AI's chip and power crunch: a resilience risk nobody planned for",
+     "theme": "Chips & compute",
+     "trend": {
+      "this_week": 65,
+      "share_pct": 8.5,
+      "share_before_pct": 8.7,
+      "change_pct": -3,
+      "label": "Steady"
+     },
+     "why_now": "65 stories this week on chips & compute: 8.5% of all news, compared with 8.7% over the 3 weeks before (steady). Biggest story: \"ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More…\" (The Hacker News).",
+     "angle": "Connect AI infrastructure news (chips, data centres, power, export rules) to availability and continuity risks for organisations that depend on AI services.",
+     "outline": [
+      "The infrastructure news of the week",
+      "Concentration and supply risks",
+      "What happens to your AI-dependent processes in an outage",
+      "Building fallback options"
+     ],
+     "audience": "IT leaders and architects",
+     "sources": [
+      {
+       "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+       "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+       "source": "The Hacker News",
+       "published": "2026-12-03T17:45:35Z"
+      },
+      {
+       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+       "source": "The Verge",
+       "published": "2026-12-07T18:26:12Z"
+      },
+      {
+       "title": "SpaceX Approval Boosts the Push for Orbital Data Centers",
+       "url": "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers",
+       "source": "Data Center Knowledge",
+       "published": "2026-12-07T14:07:15Z"
+      },
+      {
+       "title": "Can Spray Cooling Scale for AI Data Center Workloads?",
+       "url": "https://www.datacenterknowledge.com/cooling/can-spray-cooling-scale-for-ai-data-center-workloads-",
+       "source": "Data Center Knowledge",
+       "published": "2026-12-07T10:00:00Z"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "AI agents are getting access to everything. Who is watching them?",
+     "theme": "AI agents",
+     "trend": {
+      "this_week": 58,
+      "share_pct": 7.6,
+      "share_before_pct": 6.9,
+      "change_pct": 9,
+      "label": "Steady"
+     },
+     "why_now": "58 stories this week on AI agents: 7.6% of all news, compared with 6.9% over the 3 weeks before (steady). Biggest story: \"⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and…\" (The Hacker News).",
+     "angle": "Discuss what happens when AI agents act on systems with real permissions: identity, logging, guardrails, and how to roll back when an agent makes a mistake.",
+     "outline": [
+      "What's new with AI agents this week",
+      "The access problem: agents as non-human identities",
+      "Guardrails, approvals and audit logs",
+      "Planning for agent failures and rollback"
+     ],
+     "audience": "IT, security and AI teams",
+     "sources": [
+      {
+       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+       "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+       "source": "The Hacker News",
+       "published": "2026-12-07T16:12:42Z"
+      },
+      {
+       "title": "AI agent that failed to breach Perplexity compromised two other companies",
+       "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+       "source": "Help Net Security",
+       "published": "2026-12-03T10:42:54Z"
+      },
+      {
+       "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+       "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+       "source": "The Hacker News",
+       "published": "2026-12-01T15:40:23Z"
+      },
+      {
+       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+       "source": "The Verge",
+       "published": "2026-12-07T18:26:12Z"
+      }
+     ]
+    }
+   ],
+   "emailed_at": null
+  },
+  {
    "week_id": "2026-W49",
    "label": "23 Nov – 30 Nov 2026",
    "period": {

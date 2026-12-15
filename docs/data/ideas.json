@@ -1,6 +1,372 @@
 {
  "weeks": [
   {
+   "week_id": "2026-W51",
+   "label": "08 Dec – 15 Dec 2026",
+   "period": {
+    "from": "2026-12-08T02:35:31+00:00",
+    "to": "2026-12-15T02:35:31+00:00"
+   },
+   "generated_at": "2026-12-15T02:35:45+00:00",
+   "summary": {
+    "stories": 780,
+    "by_area": {
+     "cyber": 369,
+     "ai": 174,
+     "tech": 237,
+     "drp": 36
+    },
+    "critical_high": 80,
+    "rising": [
+     {
+      "theme": "Ransomware",
+      "this_week": 26,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "Vulnerability",
+      "this_week": 150,
+      "trend": "Rising"
+     },
+     {
+      "theme": "Arrests & takedowns",
+      "this_week": 23,
+      "trend": "Rising"
+     }
+    ],
+    "history_ok": true,
+    "top_stories": [
+     {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical"
+     },
+     {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica",
+      "severity": "critical"
+     }
+    ]
+   },
+   "ideas": [
+    {
+     "number": 1,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "From cyberattack to back in business: lessons from this week's incidents",
+     "theme": "Cyberattacks & incidents",
+     "trend": {
+      "this_week": 56,
+      "share_pct": 7.2,
+      "share_before_pct": 5.9,
+      "change_pct": 22,
+      "label": "Rising"
+     },
+     "why_now": "56 stories this week on cyberattacks & incidents: 7.2% of all news, compared with 5.9% over the 3 weeks before (rising). Biggest story: \"Woolworths halts online shopping after second cyberattack, customer data offered on dark…\" (Help Net Security).",
+     "angle": "Look beyond the breach headline to the business impact: what stopped working, how long it took to restore operations, and how the company communicated.",
+     "outline": [
+      "The incidents and their business impact",
+      "What a good first 72 hours looks like",
+      "Communication: customers, staff, regulators",
+      "Building a cyber-incident playbook into your DR plan"
+     ],
+     "audience": "IT and business continuity teams",
+     "sources": [
+      {
+       "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+       "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+       "source": "Help Net Security",
+       "published": "2026-12-09T14:42:03Z"
+      },
+      {
+       "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+       "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+       "source": "The Register",
+       "published": "2026-12-14T12:34:00Z"
+      },
+      {
+       "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+       "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+       "source": "Help Net Security",
+       "published": "2026-12-11T06:30:39Z"
+      },
+      {
+       "title": "Nestlé confirms cyberattack impacting customer, partner data",
+       "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+       "source": "BleepingComputer",
+       "published": "2026-12-10T14:04:41Z"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "What this week's Akira ransomware attacks teach us about ransomware recovery",
+     "theme": "Ransomware",
+     "trend": {
+      "this_week": 26,
+      "share_pct": 3.3,
+      "share_before_pct": 1.9,
+      "change_pct": 75,
+      "label": "Rising fast"
+     },
+     "why_now": "26 stories this week on ransomware: 3.3% of all news, compared with 1.9% over the 3 weeks before (rising fast). Biggest story: \"NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers\" (Help Net Security).",
+     "angle": "Skip the attack play-by-play. Focus on what decided how fast victims got back on their feet: offline or immutable backups, tested restore times (RTO), and who decides between rebuilding and paying.",
+     "outline": [
+      "This week's incidents in one paragraph each",
+      "Where recovery broke down: backups, identity, decisions",
+      "A 5-step ransomware recovery checklist",
+      "How to test it: a 60-minute tabletop exercise"
+     ],
+     "audience": "IT managers and DR / BCP owners",
+     "sources": [
+      {
+       "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+       "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+       "source": "Help Net Security",
+       "published": "2026-12-14T12:18:45Z"
+      },
+      {
+       "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+       "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+       "source": "The Register",
+       "published": "2026-12-14T14:31:00Z"
+      },
+      {
+       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+       "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+       "source": "BleepingComputer",
+       "published": "2026-12-10T23:15:51Z"
+      },
+      {
+       "title": "Emperador Ransomware Attack Spills From One Company to Another",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+       "source": "Dark Reading",
+       "published": "2026-12-10T16:33:02Z"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "150 vulnerability stories in one week: how to decide what to patch first",
+     "theme": "Vulnerability",
+     "trend": {
+      "this_week": 150,
+      "share_pct": 19.2,
+      "share_before_pct": 13.9,
+      "change_pct": 38,
+      "label": "Rising"
+     },
+     "why_now": "150 stories this week on vulnerability: 19.2% of all news, compared with 13.9% over the 3 weeks before (rising). Biggest story: \"Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability\" (The Hacker News).",
+     "angle": "Help readers decide what to patch first using exploitation status (CISA KEV), exposure and business impact rather than CVSS alone.",
+     "outline": [
+      "This week's most important vulnerabilities",
+      "Why CVSS alone misleads",
+      "A simple prioritisation matrix",
+      "Emergency change process without breaking production"
+     ],
+     "audience": "Security and IT teams",
+     "sources": [
+      {
+       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+       "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+       "source": "The Hacker News",
+       "published": "2026-12-11T05:03:54Z"
+      },
+      {
+       "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+       "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+       "source": "The Hacker News",
+       "published": "2026-12-10T06:25:53Z"
+      },
+      {
+       "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+       "source": "BleepingComputer",
+       "published": "2026-12-10T20:18:19Z"
+      },
+      {
+       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+       "source": "Ars Technica",
+       "published": "2026-12-10T21:02:53Z"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "44 breach stories in 7 days: the patterns behind the headlines",
+     "theme": "Data breach / leak",
+     "trend": {
+      "this_week": 44,
+      "share_pct": 5.6,
+      "share_before_pct": 7.7,
+      "change_pct": -26,
+      "label": "Falling"
+     },
+     "why_now": "44 stories this week on data breach / leak: 5.6% of all news, compared with 7.7% over the 3 weeks before (falling). Biggest story: \"Avant Data Breach Impacts Close to 11 Million People\" (SecurityWeek).",
+     "angle": "Find the common root causes (stolen credentials, third parties, misconfiguration) and judge how well each company detected, contained and disclosed the breach.",
+     "outline": [
+      "The breaches of the week",
+      "Three root causes that keep repeating",
+      "Detection and disclosure: who did it well",
+      "Five controls that would have helped"
+     ],
+     "audience": "Security teams and business leaders",
+     "sources": [
+      {
+       "title": "Avant Data Breach Impacts Close to 11 Million People",
+       "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+       "source": "SecurityWeek",
+       "published": "2026-12-11T11:54:55Z"
+      },
+      {
+       "title": "Australia Post Data Breach Impacts 5.3 Million People",
+       "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+       "source": "SecurityWeek",
+       "published": "2026-12-09T13:59:31Z"
+      },
+      {
+       "title": "Australia Post discloses data breach affecting 5 million customers",
+       "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T09:57:06Z"
+      },
+      {
+       "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+       "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+       "source": "The Record",
+       "published": "2026-12-10T14:21:00Z"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "AI agents are getting access to everything. Who is watching them?",
+     "theme": "AI agents",
+     "trend": {
+      "this_week": 70,
+      "share_pct": 9.0,
+      "share_before_pct": 7.1,
+      "change_pct": 27,
+      "label": "Rising"
+     },
+     "why_now": "70 stories this week on AI agents: 9% of all news, compared with 7.1% over the 3 weeks before (rising). Biggest story: \"PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches\" (Help Net Security).",
+     "angle": "Discuss what happens when AI agents act on systems with real permissions: identity, logging, guardrails, and how to roll back when an agent makes a mistake.",
+     "outline": [
+      "What's new with AI agents this week",
+      "The access problem: agents as non-human identities",
+      "Guardrails, approvals and audit logs",
+      "Planning for agent failures and rollback"
+     ],
+     "audience": "IT, security and AI teams",
+     "sources": [
+      {
+       "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+       "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+       "source": "Help Net Security",
+       "published": "2026-12-14T14:12:50Z"
+      },
+      {
+       "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+       "source": "The Hacker News",
+       "published": "2026-12-14T13:16:08Z"
+      },
+      {
+       "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+       "url": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+       "source": "Infosecurity Magazine",
+       "published": "2026-12-09T16:00:00Z"
+      },
+      {
+       "title": "AI agents escape significantly less once you close the door",
+       "url": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+       "source": "Help Net Security",
+       "published": "2026-12-08T06:00:35Z"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "Following the money: what this week's AI deals say about security",
+     "theme": "AI business & funding",
+     "trend": {
+      "this_week": 44,
+      "share_pct": 5.6,
+      "share_before_pct": 4.3,
+      "change_pct": 32,
+      "label": "Rising"
+     },
+     "why_now": "44 stories this week on AI business & funding: 5.6% of all news, compared with 4.3% over the 3 weeks before (rising). Biggest story: \"Perplexity raises at $35B valuation with participation from Nvidia\" (TechCrunch).",
+     "angle": "Read the deals as signals: where investors and vendors think security and AI are heading.",
+     "outline": [
+      "The deals of the week",
+      "Patterns and trends",
+      "What it means for buyers",
+      "Predictions"
+     ],
+     "audience": "Tech and business readers",
+     "sources": [
+      {
+       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+       "source": "TechCrunch",
+       "published": "2026-12-14T20:41:52Z"
+      },
+      {
+       "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+       "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+       "source": "TechCrunch",
+       "published": "2026-12-14T19:20:57Z"
+      },
+      {
+       "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+       "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+       "source": "Help Net Security",
+       "published": "2026-12-14T08:10:25Z"
+      },
+      {
+       "title": "Google may have paused its work with data-labeling startup Mercor",
+       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+       "source": "TechCrunch – AI",
+       "published": "2026-12-12T20:50:56Z"
+      }
+     ]
+    }
+   ],
+   "emailed_at": null
+  },
+  {
    "week_id": "2026-W50",
    "label": "30 Nov – 07 Dec 2026",
    "period": {

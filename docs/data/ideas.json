@@ -1,6 +1,372 @@
 {
  "weeks": [
   {
+   "week_id": "2026-W52",
+   "label": "14 Dec – 21 Dec 2026",
+   "period": {
+    "from": "2026-12-14T16:06:19+00:00",
+    "to": "2026-12-21T16:06:19+00:00"
+   },
+   "generated_at": "2026-12-21T16:06:39+00:00",
+   "summary": {
+    "stories": 764,
+    "by_area": {
+     "cyber": 379,
+     "ai": 153,
+     "tech": 232,
+     "drp": 32
+    },
+    "critical_high": 82,
+    "rising": [
+     {
+      "theme": "DDoS",
+      "this_week": 7,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "Malware",
+      "this_week": 52,
+      "trend": "Rising"
+     },
+     {
+      "theme": "Vulnerability",
+      "this_week": 162,
+      "trend": "Rising"
+     }
+    ],
+    "history_ok": true,
+    "top_stories": [
+     {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Critical Cisco Vulnerability Under Active Exploitation",
+      "url": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+      "source": "Infosecurity Magazine",
+      "severity": "critical"
+     },
+     {
+      "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+      "source": "Help Net Security",
+      "severity": "critical"
+     },
+     {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     }
+    ]
+   },
+   "ideas": [
+    {
+     "number": 1,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "From cyberattack to back in business: lessons from this week's incidents",
+     "theme": "Cyberattacks & incidents",
+     "trend": {
+      "this_week": 48,
+      "share_pct": 6.3,
+      "share_before_pct": 6.8,
+      "change_pct": -8,
+      "label": "Steady"
+     },
+     "why_now": "48 stories this week on cyberattacks & incidents: 6.3% of all news, compared with 6.8% over the 3 weeks before (steady). Biggest story: \"MetLife confirms data breach after November cyberattack\" (TechCrunch).",
+     "angle": "Look beyond the breach headline to the business impact: what stopped working, how long it took to restore operations, and how the company communicated.",
+     "outline": [
+      "The incidents and their business impact",
+      "What a good first 72 hours looks like",
+      "Communication: customers, staff, regulators",
+      "Building a cyber-incident playbook into your DR plan"
+     ],
+     "audience": "IT and business continuity teams",
+     "sources": [
+      {
+       "title": "MetLife confirms data breach after November cyberattack",
+       "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+       "source": "TechCrunch",
+       "published": "2026-12-15T14:28:43Z"
+      },
+      {
+       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+       "source": "BleepingComputer",
+       "published": "2026-12-17T01:34:34Z"
+      },
+      {
+       "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+       "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+       "source": "The Record",
+       "published": "2026-12-18T15:21:00Z"
+      },
+      {
+       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+       "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+       "source": "SecurityWeek",
+       "published": "2026-12-15T13:24:51Z"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "Cloud concentration risk: what happens when your provider has a bad week",
+     "theme": "Cloud & infrastructure",
+     "trend": {
+      "this_week": 23,
+      "share_pct": 3.0,
+      "share_before_pct": 4.3,
+      "change_pct": -30,
+      "label": "Falling"
+     },
+     "why_now": "23 stories this week on cloud & infrastructure: 3% of all news, compared with 4.3% over the 3 weeks before (falling). Biggest story: \"Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud…\" (Help Net Security).",
+     "angle": "Use this week's cloud news to discuss shared-responsibility gaps, multi-region design and what 'exit strategy' really means.",
+     "outline": [
+      "What happened this week",
+      "Shared responsibility: what the provider will not recover for you",
+      "Multi-region vs. multi-cloud: costs and benefits",
+      "A practical cloud resilience checklist"
+     ],
+     "audience": "Cloud architects, IT managers",
+     "sources": [
+      {
+       "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+       "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+       "source": "Help Net Security",
+       "published": "2026-12-15T13:14:58Z"
+      },
+      {
+       "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+       "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+       "source": "The Hacker News",
+       "published": "2026-12-16T16:56:17Z"
+      },
+      {
+       "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+       "url": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+       "source": "Infosecurity Magazine",
+       "published": "2026-12-16T15:00:00Z"
+      },
+      {
+       "title": "Microsoft Security Scan Triggered Major Azure Outage",
+       "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+       "source": "SecurityWeek",
+       "published": "2026-12-18T12:53:57Z"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "162 vulnerability stories in one week: how to decide what to patch first",
+     "theme": "Vulnerability",
+     "trend": {
+      "this_week": 162,
+      "share_pct": 21.2,
+      "share_before_pct": 13.9,
+      "change_pct": 53,
+      "label": "Rising"
+     },
+     "why_now": "162 stories this week on vulnerability: 21.2% of all news, compared with 13.9% over the 3 weeks before (rising). Biggest story: \"Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls\" (The Hacker News).",
+     "angle": "Help readers decide what to patch first using exploitation status (CISA KEV), exposure and business impact rather than CVSS alone.",
+     "outline": [
+      "This week's most important vulnerabilities",
+      "Why CVSS alone misleads",
+      "A simple prioritisation matrix",
+      "Emergency change process without breaking production"
+     ],
+     "audience": "Security and IT teams",
+     "sources": [
+      {
+       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+       "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+       "source": "The Hacker News",
+       "published": "2026-12-16T18:49:03Z"
+      },
+      {
+       "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+       "source": "The Hacker News",
+       "published": "2026-12-17T05:16:22Z"
+      },
+      {
+       "title": "Critical Cisco Vulnerability Under Active Exploitation",
+       "url": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+       "source": "Infosecurity Magazine",
+       "published": "2026-12-18T13:15:00Z"
+      },
+      {
+       "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+       "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+       "source": "Help Net Security",
+       "published": "2026-12-17T12:30:04Z"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "The malware of the week, explained without jargon",
+     "theme": "Malware",
+     "trend": {
+      "this_week": 52,
+      "share_pct": 6.8,
+      "share_before_pct": 4.0,
+      "change_pct": 72,
+      "label": "Rising"
+     },
+     "why_now": "52 stories this week on malware: 6.8% of all news, compared with 4% over the 3 weeks before (rising). Biggest story: \"Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching\" (The Hacker News).",
+     "angle": "Explain how this week's malware gets in, what it steals, and how to spot it, in plain language.",
+     "outline": [
+      "The malware families in the news",
+      "How the infection works step by step",
+      "Signs to look for",
+      "Protection that actually helps"
+     ],
+     "audience": "General IT audience",
+     "sources": [
+      {
+       "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+       "source": "The Hacker News",
+       "published": "2026-12-17T05:16:22Z"
+      },
+      {
+       "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+       "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+       "source": "Help Net Security",
+       "published": "2026-12-15T13:14:58Z"
+      },
+      {
+       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+       "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+       "source": "SecurityWeek",
+       "published": "2026-12-15T11:37:57Z"
+      },
+      {
+       "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+       "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+       "source": "The Hacker News",
+       "published": "2026-12-15T09:27:30Z"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "This week's AI research, explained for practitioners",
+     "theme": "Models & research",
+     "trend": {
+      "this_week": 54,
+      "share_pct": 7.1,
+      "share_before_pct": 5.6,
+      "change_pct": 26,
+      "label": "Rising"
+     },
+     "why_now": "54 stories this week on models & research: 7.1% of all news, compared with 5.6% over the 3 weeks before (rising). Biggest story: \"'Without them, Predator was useless': Researchers finger US vendor as spyware strain's…\" (The Register – Security).",
+     "angle": "Pick the 2–3 research results with real-world impact and explain them simply.",
+     "outline": [
+      "The research highlights",
+      "Why they matter",
+      "Limits and caveats",
+      "What to try or watch next"
+     ],
+     "audience": "AI-curious professionals",
+     "sources": [
+      {
+       "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+       "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+       "source": "The Register – Security",
+       "published": "2026-12-14T16:34:00Z"
+      },
+      {
+       "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+       "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+       "source": "The Record",
+       "published": "2026-12-16T20:52:00Z"
+      },
+      {
+       "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+       "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+       "source": "The Record",
+       "published": "2026-12-17T19:33:00Z"
+      },
+      {
+       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+       "source": "TechCrunch",
+       "published": "2026-12-21T14:34:10Z"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "Following the money: what this week's AI deals say about security",
+     "theme": "AI business & funding",
+     "trend": {
+      "this_week": 44,
+      "share_pct": 5.8,
+      "share_before_pct": 4.4,
+      "change_pct": 32,
+      "label": "Rising"
+     },
+     "why_now": "44 stories this week on AI business & funding: 5.8% of all news, compared with 4.4% over the 3 weeks before (rising). Biggest story: \"Crux raises $100M Series C to help finance energy for the AI buildout\" (TechCrunch).",
+     "angle": "Read the deals as signals: where investors and vendors think security and AI are heading.",
+     "outline": [
+      "The deals of the week",
+      "Patterns and trends",
+      "What it means for buyers",
+      "Predictions"
+     ],
+     "audience": "Tech and business readers",
+     "sources": [
+      {
+       "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+       "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+       "source": "TechCrunch",
+       "published": "2026-12-17T15:00:00Z"
+      },
+      {
+       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+       "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+       "source": "SecurityWeek",
+       "published": "2026-12-17T05:31:30Z"
+      },
+      {
+       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+       "source": "Hugging Face Blog",
+       "published": "2026-12-17T00:00:00Z"
+      },
+      {
+       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+       "source": "TechCrunch – AI",
+       "published": "2026-12-16T19:13:34Z"
+      }
+     ]
+    }
+   ],
+   "emailed_at": null
+  },
+  {
    "week_id": "2026-W51",
    "label": "08 Dec – 15 Dec 2026",
    "period": {

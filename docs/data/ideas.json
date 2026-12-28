@@ -1,6 +1,372 @@
 {
  "weeks": [
   {
+   "week_id": "2026-W53",
+   "label": "21 Dec – 28 Dec 2026",
+   "period": {
+    "from": "2026-12-21T17:12:07+00:00",
+    "to": "2026-12-28T17:12:07+00:00"
+   },
+   "generated_at": "2026-12-28T17:12:21+00:00",
+   "summary": {
+    "stories": 412,
+    "by_area": {
+     "cyber": 219,
+     "ai": 66,
+     "tech": 127,
+     "drp": 13
+    },
+    "critical_high": 40,
+    "rising": [
+     {
+      "theme": "Arrests & takedowns",
+      "this_week": 16,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "AI policy & regulation",
+      "this_week": 4,
+      "trend": "Rising fast"
+     },
+     {
+      "theme": "Models & research",
+      "this_week": 35,
+      "trend": "Rising"
+     }
+    ],
+    "history_ok": true,
+    "top_stories": [
+     {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "source": "SecurityWeek",
+      "severity": "critical"
+     },
+     {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "severity": "critical"
+     },
+     {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     },
+     {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "severity": "critical"
+     }
+    ]
+   },
+   "ideas": [
+    {
+     "number": 1,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "From cyberattack to back in business: lessons from this week's incidents",
+     "theme": "Cyberattacks & incidents",
+     "trend": {
+      "this_week": 30,
+      "share_pct": 7.3,
+      "share_before_pct": 6.3,
+      "change_pct": 16,
+      "label": "Steady"
+     },
+     "why_now": "30 stories this week on cyberattacks & incidents: 7.3% of all news, compared with 6.3% over the 3 weeks before (steady). Biggest story: \"Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking…\" (TechCrunch – AI).",
+     "angle": "Look beyond the breach headline to the business impact: what stopped working, how long it took to restore operations, and how the company communicated.",
+     "outline": [
+      "The incidents and their business impact",
+      "What a good first 72 hours looks like",
+      "Communication: customers, staff, regulators",
+      "Building a cyber-incident playbook into your DR plan"
+     ],
+     "audience": "IT and business continuity teams",
+     "sources": [
+      {
+       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+       "source": "TechCrunch – AI",
+       "published": "2026-12-23T16:43:29Z"
+      },
+      {
+       "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+       "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+       "source": "The Verge",
+       "published": "2026-12-28T16:19:35Z"
+      },
+      {
+       "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+       "source": "The Record",
+       "published": "2026-12-28T14:45:00Z"
+      },
+      {
+       "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+       "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+       "source": "The Record",
+       "published": "2026-12-28T13:00:00Z"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "area": "drp",
+     "area_label": "DRP & resilience",
+     "title": "Cloud concentration risk: what happens when your provider has a bad week",
+     "theme": "Cloud & infrastructure",
+     "trend": {
+      "this_week": 20,
+      "share_pct": 4.9,
+      "share_before_pct": 3.8,
+      "change_pct": 26,
+      "label": "Rising"
+     },
+     "why_now": "20 stories this week on cloud & infrastructure: 4.9% of all news, compared with 3.8% over the 3 weeks before (rising). Biggest story: \"ScyllaDB Cloud Breach Exposes Customer Data and Source Code\" (SecurityWeek).",
+     "angle": "Use this week's cloud news to discuss shared-responsibility gaps, multi-region design and what 'exit strategy' really means.",
+     "outline": [
+      "What happened this week",
+      "Shared responsibility: what the provider will not recover for you",
+      "Multi-region vs. multi-cloud: costs and benefits",
+      "A practical cloud resilience checklist"
+     ],
+     "audience": "Cloud architects, IT managers",
+     "sources": [
+      {
+       "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+       "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+       "source": "SecurityWeek",
+       "published": "2026-12-24T12:19:04Z"
+      },
+      {
+       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+       "source": "BleepingComputer",
+       "published": "2026-12-22T11:11:31Z"
+      },
+      {
+       "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+       "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+       "source": "SecurityWeek",
+       "published": "2026-12-22T09:44:41Z"
+      },
+      {
+       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+       "source": "BleepingComputer",
+       "published": "2026-12-22T21:25:12Z"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "65 vulnerability stories in one week: how to decide what to patch first",
+     "theme": "Vulnerability",
+     "trend": {
+      "this_week": 65,
+      "share_pct": 15.8,
+      "share_before_pct": 17.1,
+      "change_pct": -8,
+      "label": "Steady"
+     },
+     "why_now": "65 stories this week on vulnerability: 15.8% of all news, compared with 17.1% over the 3 weeks before (steady). Biggest story: \"Critical Trellix Vulnerabilities Linked to Zero-Day Attacks\" (SecurityWeek).",
+     "angle": "Help readers decide what to patch first using exploitation status (CISA KEV), exposure and business impact rather than CVSS alone.",
+     "outline": [
+      "This week's most important vulnerabilities",
+      "Why CVSS alone misleads",
+      "A simple prioritisation matrix",
+      "Emergency change process without breaking production"
+     ],
+     "audience": "Security and IT teams",
+     "sources": [
+      {
+       "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+       "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+       "source": "SecurityWeek",
+       "published": "2026-12-23T06:47:22Z"
+      },
+      {
+       "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+       "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+       "source": "The Hacker News",
+       "published": "2026-12-24T09:24:16Z"
+      },
+      {
+       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+       "source": "BleepingComputer",
+       "published": "2026-12-23T09:34:17Z"
+      },
+      {
+       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+       "source": "The Hacker News",
+       "published": "2026-12-24T05:48:28Z"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "area": "cyber",
+     "area_label": "Cybersecurity",
+     "title": "35 breach stories in 7 days: the patterns behind the headlines",
+     "theme": "Data breach / leak",
+     "trend": {
+      "this_week": 35,
+      "share_pct": 8.5,
+      "share_before_pct": 6.8,
+      "change_pct": 25,
+      "label": "Rising"
+     },
+     "why_now": "35 stories this week on data breach / leak: 8.5% of all news, compared with 6.8% over the 3 weeks before (rising). Biggest story: \"Singapore healthcare data breach impacts 1.1 million people\" (BleepingComputer).",
+     "angle": "Find the common root causes (stolen credentials, third parties, misconfiguration) and judge how well each company detected, contained and disclosed the breach.",
+     "outline": [
+      "The breaches of the week",
+      "Three root causes that keep repeating",
+      "Detection and disclosure: who did it well",
+      "Five controls that would have helped"
+     ],
+     "audience": "Security teams and business leaders",
+     "sources": [
+      {
+       "title": "Singapore healthcare data breach impacts 1.1 million people",
+       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+       "source": "BleepingComputer",
+       "published": "2026-12-24T20:35:45Z"
+      },
+      {
+       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+       "source": "BleepingComputer",
+       "published": "2026-12-24T14:00:43Z"
+      },
+      {
+       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+       "source": "The Hacker News",
+       "published": "2026-12-22T17:42:41Z"
+      },
+      {
+       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+       "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+       "source": "SecurityWeek",
+       "published": "2026-12-23T11:49:58Z"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "This week's AI research, explained for practitioners",
+     "theme": "Models & research",
+     "trend": {
+      "this_week": 35,
+      "share_pct": 8.5,
+      "share_before_pct": 6.2,
+      "change_pct": 38,
+      "label": "Rising"
+     },
+     "why_now": "35 stories this week on models & research: 8.5% of all news, compared with 6.2% over the 3 weeks before (rising). Biggest story: \"PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks\" (SecurityWeek).",
+     "angle": "Pick the 2–3 research results with real-world impact and explain them simply.",
+     "outline": [
+      "The research highlights",
+      "Why they matter",
+      "Limits and caveats",
+      "What to try or watch next"
+     ],
+     "audience": "AI-curious professionals",
+     "sources": [
+      {
+       "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+       "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+       "source": "SecurityWeek",
+       "published": "2026-12-28T07:27:09Z"
+      },
+      {
+       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+       "source": "BleepingComputer",
+       "published": "2026-12-24T13:02:50Z"
+      },
+      {
+       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+       "source": "The Hacker News",
+       "published": "2026-12-24T16:02:30Z"
+      },
+      {
+       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+       "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+       "source": "SecurityWeek",
+       "published": "2026-12-25T12:33:46Z"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "area": "ai",
+     "area_label": "AI",
+     "title": "The week in LLMs: what's actually useful for security and IT teams",
+     "theme": "LLMs & generative AI",
+     "trend": {
+      "this_week": 24,
+      "share_pct": 5.8,
+      "share_before_pct": 6.0,
+      "change_pct": -4,
+      "label": "Steady"
+     },
+     "why_now": "24 stories this week on LLMs & generative AI: 5.8% of all news, compared with 6% over the 3 weeks before (steady). Biggest story: \"Mistral AI discloses breach, asks users to rotate credentials\" (BleepingComputer).",
+     "angle": "Filter the week's AI announcements down to what matters for security, IT and resilience work.",
+     "outline": [
+      "The announcements of the week",
+      "What's genuinely new vs. marketing",
+      "Practical uses in security / IT / DR",
+      "Risks and how to pilot safely"
+     ],
+     "audience": "Tech professionals",
+     "sources": [
+      {
+       "title": "Mistral AI discloses breach, asks users to rotate credentials",
+       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+       "source": "BleepingComputer",
+       "published": "2026-12-28T15:45:22Z"
+      },
+      {
+       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+       "source": "SecurityWeek",
+       "published": "2026-12-28T12:15:22Z"
+      },
+      {
+       "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+       "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+       "source": "The Hacker News",
+       "published": "2026-12-28T04:34:56Z"
+      },
+      {
+       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+       "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+       "source": "SecurityWeek",
+       "published": "2026-12-22T13:47:29Z"
+      }
+     ]
+    }
+   ],
+   "emailed_at": null
+  },
+  {
    "week_id": "2026-W52",
    "label": "14 Dec – 21 Dec 2026",
    "period": {
